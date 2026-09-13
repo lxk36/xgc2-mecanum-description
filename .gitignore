@@ -3,3 +3,5 @@ __pycache__/
 .work/
 debs/
 .ci/
+
+*.pyc

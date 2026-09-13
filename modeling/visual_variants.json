@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "release_visual": "lod10k",
+  "variants": {
+    "reference": {
+      "role": "upstream_cad",
+      "files": [
+        "meshes/nexus_base_link.STL",
+        "meshes/mecanum_wheel_left.STL",
+        "meshes/mecanum_wheel_right.STL",
+        "meshes/wheel_shaft.STL",
+        "meshes/urm04.STL"
+      ],
+      "vehicle_triangles": 109732
+    },
+    "lod10k": {
+      "role": "default_visual",
+      "urdf": "urdf/mecanum_visual_lod10k.urdf",
+      "vehicle_triangles": 9908
+    },
+    "detail": {
+      "role": "close_range_visual",
+      "urdf": "urdf/mecanum_visual_detail.urdf",
+      "vehicle_triangles": 33448
+    }
+  },
+  "physics": "Owned by the simulation package; visual selection must not modify collision, inertia, contact or sensor contracts."
+}

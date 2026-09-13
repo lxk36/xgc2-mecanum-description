@@ -2,6 +2,7 @@
 """Keep the lightweight viewer URDF visually aligned with the Gazebo model."""
 
 from pathlib import Path
+import json
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -81,11 +82,11 @@ class MecanumVisualAssetsTest(unittest.TestCase):
         self.assertEqual(camera.find("origin").attrib["xyz"], "0.205 0 0.06")
         self.assertEqual(camera.find("geometry/box").attrib["size"], "0.02 0.08 0.01")
 
-    def test_all_meshes_use_gazebo_millimetre_scale(self):
+    def test_selected_meshes_use_metres(self):
         meshes = self.root.findall(".//mesh")
         self.assertEqual(len(meshes), 13)
         for mesh in meshes:
-            self.assertEqual(mesh.attrib["scale"], "0.001 0.001 0.001")
+            self.assertEqual(mesh.get("scale", "1 1 1"), "1 1 1")
 
     def test_all_mesh_references_resolve_inside_this_package(self):
         expected_prefix = "package://mecanum_description/"
@@ -102,13 +103,24 @@ class MecanumVisualAssetsTest(unittest.TestCase):
         self.assertEqual(
             referenced,
             {
-                "meshes/mecanum_wheel_left.STL",
-                "meshes/mecanum_wheel_right.STL",
-                "meshes/nexus_base_link.STL",
-                "meshes/urm04.STL",
-                "meshes/wheel_shaft.STL",
+                "meshes/lod10k/mecanum_wheel_left.dae",
+                "meshes/lod10k/mecanum_wheel_right.dae",
+                "meshes/lod10k/nexus_base_link.dae",
+                "meshes/lod10k/urm04.dae",
+                "meshes/lod10k/wheel_shaft.dae",
             },
         )
+
+    def test_rendered_triangle_budget(self):
+        total = 12  # Stereo camera box.
+        ns = {'c': 'http://www.collada.org/2005/11/COLLADASchema'}
+        for mesh in self.root.findall('.//visual/geometry/mesh'):
+            relative = mesh.get('filename').split('package://mecanum_description/', 1)[1]
+            dae = ET.parse(PACKAGE_ROOT / relative).getroot()
+            total += sum(int(node.get('count')) for node in dae.findall('.//c:triangles', ns))
+        report = json.loads((PACKAGE_ROOT / 'modeling/geometry_report_lod10k.json').read_text())
+        self.assertEqual(total, report['vehicle_triangles'])
+        self.assertLess(total, 10000)
 
     def test_package_remains_visual_only(self):
         self.assertEqual(self.root.tag, "robot")

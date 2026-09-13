@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="mecanum_lod10k_preview">
+    <static>true</static>
+    <link name="base_link">
+      <visual name="base_link_0">
+        <pose>0 0 0.0500000007 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/nexus_base_link.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="base_link_1">
+        <pose>0.204999998 0 0.0599999987 0 -0 0</pose>
+        <geometry>
+          <box>
+            <size>0.02 0.08 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>0.15 0.15 0.15 1</diffuse>
+          <ambient>0.15 0.15 0.15 1</ambient>
+        </material>
+      </visual>
+      <visual name="upper_left_wheel_0">
+        <pose>0.150000006 0.150000006 0.0500000007 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/mecanum_wheel_left.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="lower_left_wheel_0">
+        <pose>-0.150000006 0.150000006 0.0500000007 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/mecanum_wheel_right.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="upper_right_wheel_0">
+        <pose>0.150000006 -0.150000006 0.0500000007 -3.1415925 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/mecanum_wheel_right.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="lower_right_wheel_0">
+        <pose>-0.150000006 -0.150000006 0.0500000007 -3.1415925 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/mecanum_wheel_left.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="upper_left_wheel_shaft_0">
+        <pose>0.150000006 0.108000003 0.0500000007 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/wheel_shaft.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="upper_right_wheel_shaft_0">
+        <pose>0.150000006 -0.108000003 0.0500000007 -3.1415925 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/wheel_shaft.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="lower_left_wheel_shaft_0">
+        <pose>-0.150000006 0.108000003 0.0500000007 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/wheel_shaft.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="lower_right_wheel_shaft_0">
+        <pose>-0.150000006 -0.108000003 0.0500000007 -3.1415925 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/wheel_shaft.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="front_sensor_0">
+        <pose>0.204999998 0 0.0599999987 1.57079637 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/urm04.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="left_sensor_0">
+        <pose>0 0.108000003 0.0599999987 1.57079637 -0 1.57079637</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/urm04.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="right_sensor_0">
+        <pose>0 -0.108000003 0.0599999987 1.57079637 -0 -1.57079637</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/urm04.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="rear_sensor_0">
+        <pose>-0.201000005 0 0.0599999987 1.57079637 -0 -3.1415925</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mecanum_description/meshes/lod10k/urm04.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

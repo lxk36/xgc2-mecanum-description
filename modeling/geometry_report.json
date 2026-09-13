@@ -1,0 +1,61 @@
+{
+  "units": "millimetres",
+  "parts": {
+    "nexus_base_link": {
+      "source_sha256": "ff55045432ca4546e7084bb2fc6a2f44ac34cb5510922193ee59c6aa9069fc14",
+      "source_triangles": 1880,
+      "triangles": 1880,
+      "instances": 1,
+      "sampled_surface_deviation": {
+        "max_mm": 7.239294138650966e-17,
+        "p99_mm": 0.0,
+        "samples": 11280
+      }
+    },
+    "mecanum_wheel_left": {
+      "source_sha256": "d7dca9423f8aedcf5abb47719902c7dc9567b35e80d9ffc8a1d7bd3b291dd3bd",
+      "source_triangles": 23060,
+      "triangles": 6456,
+      "instances": 2,
+      "sampled_surface_deviation": {
+        "max_mm": 0.1576719731092453,
+        "p99_mm": 0.09884862124919891,
+        "samples": 11778
+      }
+    },
+    "mecanum_wheel_right": {
+      "source_sha256": "e72c8900c97374263bdc2e2cf3514ae93030748a2f5492edb1194dbd561c1222",
+      "source_triangles": 23068,
+      "triangles": 6458,
+      "instances": 2,
+      "sampled_surface_deviation": {
+        "max_mm": 0.18666167557239532,
+        "p99_mm": 0.09502314776182175,
+        "samples": 11782
+      }
+    },
+    "wheel_shaft": {
+      "source_sha256": "82a1b42d2659942ac90a3237542e68c498fac0948d2ae98749ecc2295d328b94",
+      "source_triangles": 376,
+      "triangles": 376,
+      "instances": 4,
+      "sampled_surface_deviation": {
+        "max_mm": 5.755839598345358e-15,
+        "p99_mm": 0.0,
+        "samples": 2256
+      }
+    },
+    "urm04": {
+      "source_sha256": "9bdfc9589c6d00bb19ae6584a3b5264dd6bb92a36d5e5ce66c18272bb8d5ae3c",
+      "source_triangles": 3520,
+      "triangles": 1056,
+      "instances": 4,
+      "sampled_surface_deviation": {
+        "max_mm": 0.04801874980330467,
+        "p99_mm": 0.036937388479709635,
+        "samples": 8448
+      }
+    }
+  },
+  "vehicle_triangles": 33448
+}

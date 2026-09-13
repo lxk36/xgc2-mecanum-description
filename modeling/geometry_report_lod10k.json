@@ -1,0 +1,322 @@
+{
+  "robot": "mecanum",
+  "units": "metres",
+  "components": [
+    {
+      "part": "nexus_base_link",
+      "name": "nexus_base_link_0",
+      "source_triangles": 1880,
+      "triangles": 360,
+      "action": "planar_chassis"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_0",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_1",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_2",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_3",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_4",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_5",
+      "source_triangles": 3594,
+      "triangles": 530,
+      "action": "wheel_side_plate"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_6",
+      "source_triangles": 3594,
+      "triangles": 530,
+      "action": "wheel_side_plate"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_7",
+      "source_triangles": 500,
+      "triangles": 96,
+      "action": "central_hub"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_8",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_9",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_10",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_11",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_0",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_1",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_2",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_3",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_4",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_5",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_6",
+      "source_triangles": 3598,
+      "triangles": 530,
+      "action": "wheel_side_plate"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_7",
+      "source_triangles": 3598,
+      "triangles": 530,
+      "action": "wheel_side_plate"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_8",
+      "source_triangles": 500,
+      "triangles": 96,
+      "action": "central_hub"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_9",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_10",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_11",
+      "source_triangles": 1708,
+      "triangles": 116,
+      "action": "fitted_barrel_profile"
+    },
+    {
+      "part": "wheel_shaft",
+      "name": "wheel_shaft_0",
+      "source_triangles": 376,
+      "triangles": 64,
+      "action": "simple_cylinder"
+    },
+    {
+      "part": "urm04",
+      "name": "urm04_0",
+      "source_triangles": 1760,
+      "triangles": 60,
+      "action": "round_sonar"
+    },
+    {
+      "part": "urm04",
+      "name": "urm04_1",
+      "source_triangles": 1760,
+      "triangles": 60,
+      "action": "round_sonar"
+    }
+  ],
+  "parts": {
+    "nexus_base_link": {
+      "triangles": 360,
+      "instances": 1,
+      "materials": 1,
+      "bounds_m": [
+        [
+          -0.20094354450702667,
+          -0.10794354975223541,
+          -0.02299460954964161
+        ],
+        [
+          0.20497439801692963,
+          0.10796568542718887,
+          0.026994260028004646
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 6720,
+        "max_m": 9.685458644526079e-05,
+        "p99_m": 8.804518438410014e-05
+      }
+    },
+    "mecanum_wheel_left": {
+      "triangles": 2200,
+      "instances": 2,
+      "materials": 1,
+      "bounds_m": [
+        [
+          -0.05101810768246651,
+          -0.025282200425863266,
+          -0.050933439284563065
+        ],
+        [
+          0.049912430346012115,
+          0.02500000223517418,
+          0.050248779356479645
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 11922,
+        "max_m": 0.0013191516045480967,
+        "p99_m": 0.0006124277133494616
+      }
+    },
+    "mecanum_wheel_right": {
+      "triangles": 2200,
+      "instances": 2,
+      "materials": 1,
+      "bounds_m": [
+        [
+          -0.05000105872750282,
+          -0.025211850181221962,
+          -0.050626590847969055
+        ],
+        [
+          0.05105794221162796,
+          0.02525496482849121,
+          0.0506310798227787
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 11924,
+        "max_m": 0.0009956542635336518,
+        "p99_m": 0.0005011865869164467
+      }
+    },
+    "wheel_shaft": {
+      "triangles": 64,
+      "instances": 4,
+      "materials": 1,
+      "bounds_m": [
+        [
+          -0.02406431920826435,
+          -0.0,
+          -0.023776695132255554
+        ],
+        [
+          0.02406431920826435,
+          0.04050000011920929,
+          0.02363990992307663
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 1320,
+        "max_m": 0.0013365712948143482,
+        "p99_m": 0.001332342391833663
+      }
+    },
+    "urm04": {
+      "triangles": 120,
+      "instances": 4,
+      "materials": 1,
+      "bounds_m": [
+        [
+          -9.437237658005415e-10,
+          -0.012500000186264515,
+          -0.029995925724506378
+        ],
+        [
+          0.005000000819563866,
+          0.012500000186264515,
+          0.029995925724506378
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 5640,
+        "max_m": 0.0035745855420827866,
+        "p99_m": 0.0035727890208363533
+      }
+    }
+  },
+  "source_assets": {
+    "meshes/nexus_base_link.STL": "ff55045432ca4546e7084bb2fc6a2f44ac34cb5510922193ee59c6aa9069fc14",
+    "meshes/mecanum_wheel_left.STL": "d7dca9423f8aedcf5abb47719902c7dc9567b35e80d9ffc8a1d7bd3b291dd3bd",
+    "meshes/mecanum_wheel_right.STL": "e72c8900c97374263bdc2e2cf3514ae93030748a2f5492edb1194dbd561c1222",
+    "meshes/wheel_shaft.STL": "82a1b42d2659942ac90a3237542e68c498fac0948d2ae98749ecc2295d328b94",
+    "meshes/urm04.STL": "9bdfc9589c6d00bb19ae6584a3b5264dd6bb92a36d5e5ce66c18272bb8d5ae3c"
+  },
+  "vehicle_triangles": 9908
+}
