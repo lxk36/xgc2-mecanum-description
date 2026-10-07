@@ -1,0 +1,1127 @@
+{
+  "robot": "mecanum",
+  "tier": "lod_medium",
+  "units": "metres",
+  "nominal_vehicle_triangle_budget": 5000,
+  "status": "selected_three_tier_candidate_runtime_acceptance_pending",
+  "generator": "memory/tools/xgc2-robot-mesh-lod/build_mecanum_multilevel.py",
+  "generator_sha256": "6714031e4945c7668250bee3169390806444751653a9638eeb06e58d44de06db",
+  "blender_version": "5.2.2 LTS",
+  "source_assets": {
+    "urdf/mecanum_visual_lod10k.urdf": "02a500a1c04538b2eb00f68280d9e02e5250b4f66b481b4c709a8e5d3be1e43a",
+    "meshes/nexus_base_link.STL": "ff55045432ca4546e7084bb2fc6a2f44ac34cb5510922193ee59c6aa9069fc14",
+    "meshes/mecanum_wheel_left.STL": "d7dca9423f8aedcf5abb47719902c7dc9567b35e80d9ffc8a1d7bd3b291dd3bd",
+    "meshes/mecanum_wheel_right.STL": "e72c8900c97374263bdc2e2cf3514ae93030748a2f5492edb1194dbd561c1222",
+    "meshes/wheel_shaft.STL": "82a1b42d2659942ac90a3237542e68c498fac0948d2ae98749ecc2295d328b94",
+    "meshes/urm04.STL": "9bdfc9589c6d00bb19ae6584a3b5264dd6bb92a36d5e5ce66c18272bb8d5ae3c"
+  },
+  "components": [
+    {
+      "part": "nexus_base_link",
+      "name": "nexus_base_link_0",
+      "source_triangles": 1880,
+      "triangles": 152,
+      "action": "planar_chassis_with_holes_retained",
+      "topology": {
+        "euler_characteristic": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "source_topology": {
+        "euler_characteristic": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "body_through_holes_preserved": true
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_0",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.03246466662565499,
+        -0.0007115966773502488,
+        -0.023847427442983953
+      ],
+      "axis": [
+        -0.42849014749665526,
+        0.7071067823154218,
+        -0.5624910593972363
+      ],
+      "source_axis_tangent_component": -0.7069992081156917,
+      "profile_stations_m": [
+        -0.023500000455166342,
+        -0.007833333399292621,
+        0.0078333336565811,
+        0.023500000712454824
+      ],
+      "profile_radii_m": [
+        0.00849439697804808,
+        0.009675715630801988,
+        0.009675715651456251,
+        0.008494397380142004
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_1",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.04019820835551277,
+        -0.0007115966666716694,
+        0.002599696159742299
+      ],
+      "axis": [
+        0.033319781513258415,
+        0.7071067809040535,
+        -0.7063213097163468
+      ],
+      "source_axis_tangent_component": -0.7069992094353877,
+      "profile_stations_m": [
+        -0.023500000025694974,
+        -0.007833333339185726,
+        0.007833333347323522,
+        0.02350000003383277
+      ],
+      "profile_radii_m": [
+        0.008494396924027946,
+        0.009675715456548321,
+        0.009675715315634695,
+        0.00849439749454878
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_2",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.02175547478559149,
+        -4.489891806868117e-06,
+        0.03389483802938353
+      ],
+      "axis": [
+        0.5950323042905753,
+        0.7071067810759244,
+        0.3820164355195891
+      ],
+      "source_axis_tangent_component": -0.7071067769032211,
+      "profile_stations_m": [
+        -0.023500000757056227,
+        -0.007833333771320863,
+        0.007833333214414501,
+        0.023500000200149865
+      ],
+      "profile_radii_m": [
+        0.008494397008714996,
+        0.009675715449658765,
+        0.009675715390384657,
+        0.00849439652073075
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_3",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.005121521319581123,
+        -4.489891510792313e-06,
+        0.03994910194388033
+      ],
+      "axis": [
+        0.7013766213753515,
+        0.7071067814019727,
+        -0.08983782434720827
+      ],
+      "source_axis_tangent_component": -0.7071067765771671,
+      "profile_stations_m": [
+        -0.023500000205979754,
+        -0.007833333432143864,
+        0.007833333341692027,
+        0.02350000011552791
+      ],
+      "profile_radii_m": [
+        0.008494396886644015,
+        0.009675715486060766,
+        0.009675715586222334,
+        0.008494397236351951
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_4",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.03845284250916024,
+        -4.489889385862842e-06,
+        0.011980802645729132
+      ],
+      "axis": [
+        0.21026575840916698,
+        0.7071067806385215,
+        0.6751209607289969
+      ],
+      "source_axis_tangent_component": -0.7071067773406648,
+      "profile_stations_m": [
+        -0.0235000001720519,
+        -0.007833333292088442,
+        0.007833333587875017,
+        0.023500000467838476
+      ],
+      "profile_radii_m": [
+        0.008494397167352495,
+        0.009675715985522937,
+        0.009675715215591489,
+        0.008494397015186396
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_5",
+      "source_triangles": 3594,
+      "triangles": 260,
+      "action": "local_side_plate_bevel_budget",
+      "topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "all_source_holes_preserved_by_topology_check": true,
+      "source_topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_6",
+      "source_triangles": 3594,
+      "triangles": 260,
+      "action": "local_side_plate_bevel_budget",
+      "topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "all_source_holes_preserved_by_topology_check": true,
+      "source_topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_7",
+      "source_triangles": 500,
+      "triangles": 64,
+      "action": "local_enclosed_hub_budget",
+      "topology": {
+        "euler_characteristic": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_8",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.008850741797306771,
+        -4.489889242734799e-06,
+        -0.03929153971035528
+      ],
+      "axis": [
+        -0.6898047806722746,
+        0.7071067824558843,
+        -0.15546498887711577
+      ],
+      "source_axis_tangent_component": -0.7071067755236328,
+      "profile_stations_m": [
+        -0.023500000231104278,
+        -0.007833333424265038,
+        0.007833333382574203,
+        0.023500000189413447
+      ],
+      "profile_radii_m": [
+        0.008494397252515667,
+        0.009675715599600381,
+        0.009675715808388172,
+        0.00849439720189847
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_9",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.01847605336210154,
+        -4.489885090220046e-06,
+        -0.035788212856587565
+      ],
+      "axis": [
+        -0.6283520916403182,
+        0.7071067785528425,
+        0.3243048760901664
+      ],
+      "source_axis_tangent_component": -0.7071067794265095,
+      "profile_stations_m": [
+        -0.023500000209616345,
+        -0.007833333087991678,
+        0.00783333403363299,
+        0.023500001155257653
+      ],
+      "profile_radii_m": [
+        0.008494397236344485,
+        0.009675715384110072,
+        0.00967571562069415,
+        0.008494396851756621
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_10",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.03715769776024918,
+        -4.489888248290226e-06,
+        -0.015539183420185433
+      ],
+      "axis": [
+        -0.2728864685820962,
+        0.7071067823156073,
+        0.6523288845881821
+      ],
+      "source_axis_tangent_component": -0.7071067756640357,
+      "profile_stations_m": [
+        -0.02350000059193783,
+        -0.00783333361578047,
+        0.00783333336037689,
+        0.023500000336534252
+      ],
+      "profile_radii_m": [
+        0.008494397554194032,
+        0.009675715251165425,
+        0.009675715670673117,
+        0.008494397162327914
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_left",
+      "name": "mecanum_wheel_left_11",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.029602100690578118,
+        -4.489894163522501e-06,
+        0.02731073711180857
+      ],
+      "axis": [
+        0.4795390240245574,
+        0.7071067795517707,
+        -0.5196559696082578
+      ],
+      "source_axis_tangent_component": -0.7071067784274147,
+      "profile_stations_m": [
+        -0.023500000707932928,
+        -0.00783333357076408,
+        0.007833333566404768,
+        0.023500000703573616
+      ],
+      "profile_radii_m": [
+        0.00849439668693778,
+        0.009675715415986974,
+        0.009675716782124913,
+        0.00849439736086777
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_0",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.03784864849564066,
+        -4.48989131830191e-06,
+        -0.013771003415777564
+      ],
+      "axis": [
+        0.24184476352785184,
+        0.7071067810845858,
+        0.6644630241769318
+      ],
+      "source_axis_tangent_component": 0.707106776894683,
+      "profile_stations_m": [
+        -0.023500000440166646,
+        -0.007833333592839033,
+        0.00783333325448858,
+        0.023500000101816194
+      ],
+      "profile_radii_m": [
+        0.008494397026781824,
+        0.009675715865195066,
+        0.009675715592886578,
+        0.008494396644187885
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_1",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.020141916498096882,
+        -4.489889120453008e-06,
+        -0.03487784296790665
+      ],
+      "axis": [
+        0.6123724369874674,
+        0.7071067801544912,
+        0.35355339042014333
+      ],
+      "source_axis_tangent_component": 0.7071067778248047,
+      "profile_stations_m": [
+        -0.023500000288535154,
+        -0.007833333283331287,
+        0.00783333372187258,
+        0.023500000727076448
+      ],
+      "profile_radii_m": [
+        0.008494397171965035,
+        0.009675715487980819,
+        0.009675715589035261,
+        0.008494397880364634
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_2",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.020134139755143166,
+        -4.489889120453278e-06,
+        0.03488233286658826
+      ],
+      "axis": [
+        -0.6123724346109534,
+        0.7071067820533655,
+        0.3535533907386375
+      ],
+      "source_axis_tangent_component": 0.7071067759258707,
+      "profile_stations_m": [
+        -0.023500000910417887,
+        -0.00783333389270327,
+        0.007833333125011346,
+        0.023500000142725967
+      ],
+      "profile_radii_m": [
+        0.008494397040141531,
+        0.009675715848592626,
+        0.00967571542224645,
+        0.0084943969215087
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_3",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        0.03784557723775681,
+        -4.489890603179512e-06,
+        0.013779441648908828
+      ],
+      "axis": [
+        -0.2418447598707437,
+        0.7071067814971886,
+        0.6644630250689273
+      ],
+      "source_axis_tangent_component": 0.7071067764818783,
+      "profile_stations_m": [
+        -0.023500000178950427,
+        -0.007833333232578517,
+        0.007833333713793394,
+        0.023500000660165304
+      ],
+      "profile_radii_m": [
+        0.00849439709480946,
+        0.009675715703619414,
+        0.009675715879003009,
+        0.008494397153268619
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_4",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.006998285441520483,
+        -4.489893203848852e-06,
+        0.03966339282855498
+      ],
+      "axis": [
+        -0.6963642388503433,
+        0.7071067823776348,
+        -0.12278780544471839
+      ],
+      "source_axis_tangent_component": 0.7071067756019567,
+      "profile_stations_m": [
+        -0.02350000005145815,
+        -0.007833333298655414,
+        0.007833333454147322,
+        0.02350000020695006
+      ],
+      "profile_radii_m": [
+        0.008494397116659565,
+        0.009675715432771428,
+        0.00967571560601583,
+        0.00849439716570598
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_5",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.03085613512266995,
+        -4.489892906680865e-06,
+        0.025885510497126677
+      ],
+      "axis": [
+        -0.4545194753977435,
+        0.7071067805791149,
+        -0.5416752231210132
+      ],
+      "source_axis_tangent_component": 0.7071067774006933,
+      "profile_stations_m": [
+        -0.023500000534087222,
+        -0.00783333344328492,
+        0.007833333647517381,
+        0.023500000738319676
+      ],
+      "profile_radii_m": [
+        0.008494396747639738,
+        0.00967571574861662,
+        0.009675715716161154,
+        0.008494397358769324
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_6",
+      "source_triangles": 3598,
+      "triangles": 260,
+      "action": "local_side_plate_bevel_budget",
+      "topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "all_source_holes_preserved_by_topology_check": true,
+      "source_topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_7",
+      "source_triangles": 3598,
+      "triangles": 260,
+      "action": "local_side_plate_bevel_budget",
+      "topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "all_source_holes_preserved_by_topology_check": true,
+      "source_topology": {
+        "euler_characteristic": -30,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_8",
+      "source_triangles": 500,
+      "triangles": 64,
+      "action": "local_enclosed_hub_budget",
+      "topology": {
+        "euler_characteristic": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      }
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_9",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.006989442087835319,
+        -4.489895656472031e-06,
+        -0.03966495213743115
+      ],
+      "axis": [
+        0.6963642394695556,
+        0.7071067819997549,
+        -0.12278780410911685
+      ],
+      "source_axis_tangent_component": 0.7071067759795703,
+      "profile_stations_m": [
+        -0.02350000024679585,
+        -0.007833333446705636,
+        0.00783333335338458,
+        0.023500000153474792
+      ],
+      "profile_radii_m": [
+        0.00849439660339625,
+        0.009675715374075782,
+        0.009675715677598964,
+        0.008494397189401112
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_10",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.04027605621373628,
+        -4.489895959648722e-06,
+        -4.489895959648669e-06
+      ],
+      "axis": [
+        -0.0,
+        0.7071067811865476,
+        -0.7071067811865474
+      ],
+      "source_axis_tangent_component": 0.7071067767928142,
+      "profile_stations_m": [
+        -0.023499999724255177,
+        -0.007833333241418394,
+        0.00783333324141839,
+        0.023499999724255177
+      ],
+      "profile_radii_m": [
+        0.008494397231679619,
+        0.00967571565397885,
+        0.00967571565397885,
+        0.00849439723167962
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "mecanum_wheel_right",
+      "name": "mecanum_wheel_right_11",
+      "source_triangles": 1708,
+      "triangles": 60,
+      "action": "source_axis_barrel_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "center_m": [
+        -0.03085036299881943,
+        -4.489892906680688e-06,
+        -0.025892389385705834
+      ],
+      "axis": [
+        0.45451947551135896,
+        0.7071067806771726,
+        -0.5416752228976736
+      ],
+      "source_axis_tangent_component": 0.7071067773017841,
+      "profile_stations_m": [
+        -0.023500000838813415,
+        -0.007833333652878052,
+        0.007833333533057311,
+        0.023500000718992674
+      ],
+      "profile_radii_m": [
+        0.008494396962382997,
+        0.009675715744467664,
+        0.009675715500544415,
+        0.008494397141545547
+      ],
+      "profile_rings": 4,
+      "circumference_segments": 8,
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "wheel_shaft",
+      "name": "wheel_shaft_0",
+      "source_triangles": 376,
+      "triangles": 44,
+      "action": "stepped_axle_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 8
+    },
+    {
+      "part": "urm04",
+      "name": "urm04_0",
+      "source_triangles": 1760,
+      "triangles": 20,
+      "action": "round_sonar_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    },
+    {
+      "part": "urm04",
+      "name": "urm04_1",
+      "source_triangles": 1760,
+      "triangles": 20,
+      "action": "round_sonar_profile_retessellation",
+      "topology": {
+        "euler_characteristic": 2,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "normal_policy": "continuous_smooth_circular_sides_flat_axial_caps_and_shaft_shoulders",
+      "side_max_shared_vertex_corner_normal_delta": 0.0,
+      "planar_cap_faces": 2
+    }
+  ],
+  "parts": {
+    "nexus_base_link": {
+      "triangles": 152,
+      "instances": 1,
+      "vehicle_triangles": 152,
+      "materials": 1,
+      "exported_triangles": 152,
+      "material_groups": 1,
+      "material_group_triangles": {
+        "scout_e6cc99": 152
+      },
+      "finite_coordinates_and_unit_normals": true,
+      "duplicate_triangles": 0,
+      "minimum_triangle_area_m2": 4.924524889057312e-07,
+      "bytes": 16729,
+      "sha256": "16595194294299279488763de419a47bed378882bf73a0a4929efd7166368cca",
+      "bounds_m": [
+        [
+          -0.200901777,
+          -0.107818119,
+          -0.0229744278
+        ],
+        [
+          0.204818428,
+          0.107907996,
+          0.0269640423
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 6096,
+        "max_m": 0.0009950018720701337,
+        "p99_m": 0.00040040657040663064
+      }
+    },
+    "mecanum_wheel_left": {
+      "triangles": 1124,
+      "instances": 2,
+      "vehicle_triangles": 2248,
+      "materials": 1,
+      "exported_triangles": 1124,
+      "material_groups": 1,
+      "centre_axial_bore_ray_clear": true,
+      "material_group_triangles": {
+        "scout_999999": 1124
+      },
+      "finite_coordinates_and_unit_normals": true,
+      "duplicate_triangles": 0,
+      "minimum_triangle_area_m2": 9.92874770254916e-07,
+      "bytes": 89273,
+      "sha256": "e389ad5c373e5d6842086fab1e3ead4fd6595bc911787b62cd26f3e089e38927",
+      "bounds_m": [
+        [
+          -0.0515361391,
+          -0.0260402765,
+          -0.051444672
+        ],
+        [
+          0.0501242019,
+          0.0268035382,
+          0.0507223681
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 8694,
+        "max_m": 0.004751989152282476,
+        "p99_m": 0.003347009581048016
+      },
+      "rollers_per_wheel": 9,
+      "roller_axis_tangent_components": [
+        -0.7069992081156917,
+        -0.7069992094353877,
+        -0.7071067769032211,
+        -0.7071067765771671,
+        -0.7071067773406648,
+        -0.7071067755236328,
+        -0.7071067794265095,
+        -0.7071067756640357,
+        -0.7071067784274147
+      ]
+    },
+    "mecanum_wheel_right": {
+      "triangles": 1124,
+      "instances": 2,
+      "vehicle_triangles": 2248,
+      "materials": 1,
+      "exported_triangles": 1124,
+      "material_groups": 1,
+      "centre_axial_bore_ray_clear": true,
+      "material_group_triangles": {
+        "scout_999999": 1124
+      },
+      "finite_coordinates_and_unit_normals": true,
+      "duplicate_triangles": 0,
+      "minimum_triangle_area_m2": 4.933413495100511e-07,
+      "bytes": 89525,
+      "sha256": "99c1e6f3a515e5cae1890f4a382e775855c7dcc09fba6d0714dfeb990f944e84",
+      "bounds_m": [
+        [
+          -0.0499517731,
+          -0.0266091935,
+          -0.0511321276
+        ],
+        [
+          0.0515693054,
+          0.026607072,
+          0.0511366166
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 8696,
+        "max_m": 0.005298887379467487,
+        "p99_m": 0.00375039572827518
+      },
+      "rollers_per_wheel": 9,
+      "roller_axis_tangent_components": [
+        0.707106776894683,
+        0.7071067778248047,
+        0.7071067759258707,
+        0.7071067764818783,
+        0.7071067756019567,
+        0.7071067774006933,
+        0.7071067759795703,
+        0.7071067767928142,
+        0.7071067773017841
+      ]
+    },
+    "wheel_shaft": {
+      "triangles": 44,
+      "instances": 4,
+      "vehicle_triangles": 176,
+      "materials": 1,
+      "exported_triangles": 44,
+      "material_groups": 1,
+      "material_group_triangles": {
+        "scout_262626": 44
+      },
+      "finite_coordinates_and_unit_normals": true,
+      "duplicate_triangles": 0,
+      "minimum_triangle_area_m2": 3.5074031525842304e-05,
+      "bytes": 5350,
+      "sha256": "dca6580a18b572fb655f114ce06df18b012c094be28174efe16afdd4ba2af5ef",
+      "bounds_m": [
+        [
+          -0.0235000011,
+          -8.89596619e-10,
+          -0.020351598
+        ],
+        [
+          0.0235000011,
+          0.0405000001,
+          0.020351598
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 1260,
+        "max_m": 0.003148401388898492,
+        "p99_m": 0.003148401388898492
+      }
+    },
+    "urm04": {
+      "triangles": 40,
+      "instances": 4,
+      "vehicle_triangles": 160,
+      "materials": 1,
+      "exported_triangles": 40,
+      "material_groups": 1,
+      "material_group_triangles": {
+        "scout_262626": 40
+      },
+      "finite_coordinates_and_unit_normals": true,
+      "duplicate_triangles": 0,
+      "minimum_triangle_area_m2": 3.124999613021338e-05,
+      "bytes": 4982,
+      "sha256": "594562302a5359742984f77383b71e4e8031c15bde7516cd42db742179bac80f",
+      "bounds_m": [
+        [
+          -9.43723766e-10,
+          -0.0108253174,
+          -0.0299959257
+        ],
+        [
+          0.00500000082,
+          0.0108253174,
+          0.0299959257
+        ]
+      ],
+      "sampled_surface_deviation": {
+        "samples": 5400,
+        "max_m": 0.0035737098660320044,
+        "p99_m": 0.003567705862224102
+      }
+    }
+  },
+  "simplification_losses": [
+    "Coarser round silhouettes and barrel circumference/profile; smooth normals do not restore geometric outline."
+  ],
+  "handedness_verified": {
+    "mecanum_wheel_left": -0.7070828730459695,
+    "mecanum_wheel_right": 0.7071067766893395
+  },
+  "primitives": [
+    {
+      "link": "base_link",
+      "name": "stereo_camera",
+      "geometry": "box",
+      "triangles": 12,
+      "size_m": [
+        0.02,
+        0.08,
+        0.01
+      ]
+    }
+  ],
+  "primitive_triangles": 12,
+  "vehicle_triangles": 4996,
+  "vehicle_material_groups": 14,
+  "mesh_file_bytes": 205859,
+  "non_visual_contract_and_visual_origins_unchanged": true,
+  "only_visual_mesh_uri_changed_vs": "urdf/mecanum_visual_lod10k.urdf",
+  "verification_scope": "Exported geometry, actual URDF references/multiplicity and unchanged XML contract; pixel/viewer QA is separate.",
+  "selection_provenance": {
+    "archived_source_variant": "lod5k",
+    "source_geometry_report_sha256": "1e8096ba8a963170dd3efa4d01b93b8390f314ce5225908a10d79f1872c3917c",
+    "source_urdf_sha256": "0b645a5bce03057df943a68b7fbaed0d671b796dd363682bc26b80aea68afb55",
+    "mesh_and_texture_bytes_unchanged": true,
+    "archive": "harness:memory/generated/robot-lod-multilevel/2026-10-07/discarded-candidates.tar.gz"
+  },
+  "nominal_budget_is_hard_cap": false
+}

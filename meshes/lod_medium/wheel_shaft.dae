@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-10-07T00:00:00Z</created>
+    <modified>2026-10-07T00:00:00Z</modified>
+    <unit name="metre" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="scout_262626_effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.075 0.075 0.075 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.15 0.15 0.15 1</color>
+            </diffuse>
+            <specular>
+              <color>0.035 0.035 0.035 1</color>
+            </specular>
+            <shininess>
+              <float>24</float>
+            </shininess>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="scout_262626" name="scout_262626">
+      <instance_effect url="#scout_262626_effect" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="geometry" name="wheel_shaft">
+      <mesh>
+        <source id="positions">
+          <float_array id="positions_array" count="72">0.0235000011 0 0 0.0117500005 8.89596619e-10 0.020351598 -0.0117500005 8.89596619e-10 0.020351598 -0.0235000011 -1.25797886e-25 -2.87792017e-18 -0.0117500005 -8.89596619e-10 -0.020351598 0.0117500005 -8.89596619e-10 -0.020351598 0.0117500005 0.0074999989 -0.020351598 0.0235000011 0.00749999983 -3.27835398e-10 -0.0117500005 0.0074999989 -0.020351598 -0.0235000011 0.00749999983 -3.27835398e-10 -0.0117500005 0.00750000076 0.020351598 0.0117500005 0.00750000076 0.020351598 0.00450000027 0.00749999937 -0.00779422931 0.00900000054 0.00749999983 -3.27835398e-10 -0.00450000027 0.00749999937 -0.00779422931 -0.00900000054 0.00749999983 -3.27835398e-10 -0.00450000027 0.0075000003 0.00779422838 0.00450000027 0.0075000003 0.00779422838 0.00450000027 0.0405000001 -0.00779423071 0.00900000054 0.0405000001 -1.77031123e-09 -0.00450000027 0.0405000001 -0.00779423071 -0.00900000054 0.0405000001 -1.77031123e-09 -0.00450000027 0.0405000001 0.00779422699 0.00450000027 0.0405000001 0.00779422699</float_array>
+          <technique_common>
+            <accessor source="#positions_array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="normals">
+          <float_array id="normals_array" count="84">0 -0.99999994 4.37113918e-08 1 0 0 0.5 0 -0.866025388 0.50000006 0 -0.866025388 -0.5 0 -0.866025388 -0.50000006 0 -0.866025388 -1 0 0 -0.50000006 0 0.866025388 -0.5 0 0.866025388 0.50000006 0 0.866025388 0.5 0 0.866025388 -5.43477308e-09 1 -3.56564556e-08 0 1 3.5656452e-08 5.43477308e-09 1 -1.78282278e-08 -5.43477485e-09 1 -5.34846833e-08 0 1 -7.13128969e-08 5.43477485e-09 1 -3.56564556e-08 1 2.61161793e-15 4.38156782e-08 0.5 -3.85849113e-08 -0.866025388 0.49999997 -3.85849077e-08 -0.866025388 -0.5 -3.85849113e-08 -0.866025388 -0.49999997 -3.85849077e-08 -0.866025388 -1 2.61161793e-15 4.38156782e-08 -0.5 3.85849077e-08 0.866025388 -0.5 3.85849042e-08 0.866025329 0.5 3.85849077e-08 0.866025388 0.5 3.85849042e-08 0.866025329 0 1 1.38297139e-07</float_array>
+          <technique_common>
+            <accessor source="#normals_array" count="28" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#positions" />
+        </vertices>
+        <triangles material="scout_262626" count="44">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#normals" offset="1" />
+          <p>0 0 1 0 2 0 2 0 3 0 4 0 4 0 5 0 0 0 2 0 4 0 0 0 0 1 5 2 6 3 0 1 6 3 7 1 5 2 4 4 8 5 5 2 8 5 6 3 4 4 3 6 9 6 4 4 9 6 8 5 3 6 2 7 10 8 3 6 10 8 9 6 2 7 1 9 11 10 2 7 11 10 10 8 1 9 0 1 7 1 1 9 7 1 11 10 7 11 6 11 12 11 7 11 12 11 13 11 6 12 8 12 14 12 6 12 14 12 12 12 8 13 9 13 15 13 8 13 15 13 14 13 9 14 10 14 16 14 9 14 16 14 15 14 10 15 11 15 17 15 10 15 17 15 16 15 11 16 7 16 13 16 11 16 13 16 17 16 13 17 12 18 18 19 13 17 18 19 19 1 12 18 14 20 20 21 12 18 20 21 18 19 14 20 15 22 21 6 14 20 21 6 20 21 15 22 16 23 22 24 15 22 22 24 21 6 16 23 17 25 23 26 16 23 23 26 22 24 17 25 13 17 19 1 17 25 19 1 23 26 23 27 19 27 18 27 18 27 20 27 21 27 21 27 22 27 23 27 18 27 21 27 23 27</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="scene">
+      <node id="wheel_shaft">
+        <instance_geometry url="#geometry">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="scout_262626" target="#scout_262626" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#scene" />
+  </scene>
+</COLLADA>
